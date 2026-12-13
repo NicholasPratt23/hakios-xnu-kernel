@@ -1,0 +1,21 @@
+{
+  "family": "sm6xxx",
+  "soc": "parrot",
+  "marketing_name": "Samsung Galaxy A36 5G (Snapdragon 6 Gen 3)",
+  "gpu": "Adreno 710",
+  "cpus": 8,
+  "default_defconfig": "qcom_generic",
+  "io_window": {
+    "base": "0x00400000",
+    "size": "0x3FC00000"
+  },
+  "bootargs": [
+    "-v",
+    "console_screen=1",
+    "console_scale=2",
+    "launchd_unsecure_cache=1",
+    "cpus=1",
+    "thermal=0"
+  ],
+  "notes": "Samsung Galaxy A36 5G (SM-A366B / a36xq, qcom,parrot) initial safe bring-up profile."
+}

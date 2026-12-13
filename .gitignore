@@ -59,3 +59,8 @@ qemu-kernel.log
 
 # the board lock bench takes for a run (BOARD.lock at the top)
 /*.lock
+
+a36-dump/
+device-tree.tar
+cmdline.txt
+iomem.txt
